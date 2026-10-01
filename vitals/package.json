@@ -7,7 +7,7 @@
     "build": "esbuild ./src/index.js --bundle --minify --tree-shaking=true --platform=browser --outfile=dist/index.js"
   },
   "devDependencies": {
-    "esbuild": "^0.15.7"
+    "esbuild": "^0.28.1"
   },
   "dependencies": {
     "web-vitals": "^3.1.0"
